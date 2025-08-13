@@ -62,7 +62,7 @@ require_once 'includes/header.php';
         <div class="col-lg-3">
             <div class="card">
                 <div class="card-header">
-                    <h5 class="mb-0">Bộ lọc</h5>
+                    <h5 class="mb-0">Filter</h5>
                 </div>
                 <div class="card-body">
                     <form method="GET" action="">

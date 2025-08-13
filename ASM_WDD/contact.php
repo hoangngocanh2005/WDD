@@ -84,19 +84,19 @@ if ($_POST) {
                         <div class="mb-3">
                             <i class="fas fa-map-marker-alt text-primary me-2"></i>
                             <strong>Address:</strong><br>
-                            123 ABC Street, District 1, HCMC
+                            Cao Dang Anh Quoc BTEC FPT
                         </div>
 
                         <div class="mb-3">
                             <i class="fas fa-phone text-primary me-2"></i>
                             <strong>Phone:</strong><br>
-                            0123-456-789
+                            0865429508
                         </div>
 
                         <div class="mb-3">
                             <i class="fas fa-envelope text-primary me-2"></i>
                             <strong>Email:</strong><br>
-                            info@naclothing.com
+                            contact@naclothing.com
                         </div>
 
                         <div class="mb-3">

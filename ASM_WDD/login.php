@@ -2,14 +2,11 @@
 $page_title = "Login";
 require_once 'config/database.php';
 require_once 'config/session.php';
-
 if (isLoggedIn()) {
     header("Location: index.php");
     exit();
 }
-
 $error = '';
-
 if ($_POST) {
     $database = new Database();
     $db = $database->getConnection();
@@ -36,7 +33,6 @@ if ($_POST) {
         $error = "Account does not exist!";
     }
 }
-
 require_once 'includes/header.php';
 ?>
 
@@ -72,7 +68,6 @@ require_once 'includes/header.php';
                     
                     <div class="text-center">
                         <p>Don't have an account? <a href="register.php">Register now</a></p>
-                        <a href="#" class="text-muted">Forgot password?</a>
                     </div>
                 </div>
             </div>
